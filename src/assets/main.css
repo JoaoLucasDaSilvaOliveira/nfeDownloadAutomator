@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:host {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh; /* Garante altura total para posicionamento */
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  pointer-events: none;
+  z-index: 2147483647;
+  
+  /* CORREÇÃO DE TAMANHO: */
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px; /* Força o tamanho base para não herdar 10px do site */
+  line-height: 1.5;
+}
+
+*, ::before, ::after {
+  box-sizing: border-box;
+}
